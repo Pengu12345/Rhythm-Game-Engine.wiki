@@ -91,4 +91,7 @@ If you add a `repeat` property, you MUST add an `interval` property as well.
 ## Examples
 
 ![](https://media.discordapp.net/attachments/634402259421102082/920381800990257222/unknown.png)
-![](https://media.discordapp.net/attachments/634402259421102082/920389283024617552/unknown.png)
+*Some cues and events.*
+
+![](https://media.discordapp.net/attachments/634402259421102082/920389488000266240/unknown.png)
+*Content of the `data/patterns/min_debug.json` file, describing all it's patterns.*
