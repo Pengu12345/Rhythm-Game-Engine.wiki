@@ -8,7 +8,9 @@ Technically speaking, the song is a *dictionnary* containing all the properties 
 
 What *does* matter though is making sure **all the properties are separated by commas** (","). Or else, the engine won't be able to load the chart correctly.
  
-# Music properties
+# Song header
+
+## Properties
 
 ### `name`
 The name of the chart. Could be used for display purposes.
@@ -38,5 +40,13 @@ The patterns that will be loaded and used throughout the remix/minigame. It is d
 If a pattern is correctly loaded, it will then be able to be used in the chart, using a `pattern` cue. (For further informations, check the **Charting** and **Loading patterns** sections.)
 
 *Example, pattern with identifier `min_xyz` will try to load the file at the path `data/patterns/min_xyz.json`.*
+
+### `chart`
+
+Check the **Charting** section.
+
+## Example
+
+![example](https://media.discordapp.net/attachments/634402259421102082/920283560794009620/unknown.png)
 
 # Charting
