@@ -1,3 +1,13 @@
+# Introduction
+
+Every chart is defined within a JSON file. It contains all the informations needed to load and play the remix/minigame.
+
+Technically speaking, the song is a *dictionnary* containing all the properties and events of the stage.
+
+**/!\ THE ORDER OF THE PROPERTIES DOESNT MATTER, AND THE AMOUNT OF NEW LINES AND SPACES WON'T CHANGE ANYTHING.** You could very well write each character in it's own line, or write the whole chart on one sigular line, it won't make a difference. The formatting is just made for readability purposes.
+
+What *does* matter though is making sure **all the properties are separated by commas** (","). Or else, the engine won't be able to load the chart correctly.
+ 
 # Music properties
 
 ### `name`
@@ -29,4 +39,4 @@ If a pattern is correctly loaded, it will then be able to be used in the chart, 
 
 *Example, pattern with identifier `min_xyz` will try to load the file at the path `data/patterns/min_xyz.json`.*
 
-
+# Charting
