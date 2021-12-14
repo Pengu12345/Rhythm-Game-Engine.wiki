@@ -13,7 +13,7 @@ For example, 4/4 songs will be defined as `"time_signature":4`, whereas 3/4 song
 
 ### `minigames`
 
-The minigames that the remix/game will use. It is defined by an *Array[]* of identifiers.
+The minigames that the remix/game will use. It is defined by an *list* `[]` of identifiers.
 
 Those identifiers are linked to scenes in the project. If you want to learn more about it, check the `data/scene_route.json` file.
 
@@ -23,7 +23,7 @@ This is simply the identifier of the minigame that will be displayed at the star
 
 ### `loaded_patterns`
 
-The patterns that will be loaded and used throughout the remix/minigame. It is defined by an *Array[]* of identifiers.
+The patterns that will be loaded and used throughout the remix/minigame. It is defined by an *list* `[]` of identifiers.
 
 If a pattern is correctly loaded, it will then be able to be used in the chart, using a `pattern` cue. (For further informations, check the **Charting** and **Loading patterns** sections.)
 
