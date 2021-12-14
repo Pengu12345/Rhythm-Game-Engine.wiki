@@ -1,0 +1,32 @@
+# Music properties
+
+### `name`
+The name of the chart. Could be used for display purposes.
+
+### `bpm`
+The starting bpm that the song will use.
+
+### `time_signature`
+The length of a bar, in terms of beats.
+
+For example, 4/4 songs will be defined as `"time_signature":4`, whereas 3/4 songs will use `"time_signature":3`.
+
+### `minigames`
+
+The minigames that the remix/game will use. It is defined by an *Array[]* of identifiers.
+
+Those identifiers are linked to scenes in the project. If you want to learn more about it, check the `data/scene_route.json` file.
+
+### `starting_minigame`
+
+This is simply the identifier of the minigame that will be displayed at the start of the song.
+
+### `loaded_patterns`
+
+The patterns that will be loaded and used throughout the remix/minigame. It is defined by an *Array[]* of identifiers.
+
+If a pattern is correctly loaded, it will then be able to be used in the chart, using a `pattern` cue. (For further informations, check the **Charting** and **Loading patterns** sections.)
+
+*Example, pattern with identifier `min_xyz` will try to load the file at the path `data/patterns/min_xyz.json`.*
+
+
