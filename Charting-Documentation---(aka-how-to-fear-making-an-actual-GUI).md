@@ -4,7 +4,7 @@ Every chart is defined within a JSON file. It contains all the informations need
 
 Technically speaking, the song is a *dictionnary* containing all the properties and events of the stage.
 
-**/!\ THE ORDER OF THE PROPERTIES DOESNT MATTER, AND THE AMOUNT OF NEW LINES AND SPACES WON'T CHANGE ANYTHING.** You could very well write each character in it's own line, or write the whole chart on one sigular line, it won't make a difference. The formatting is just made for readability purposes.
+**/!\ THE ORDER OF THE PROPERTIES DOESNT MATTER, AND THE AMOUNT OF NEW LINES WON'T CHANGE ANYTHING.** The formatting is just made for readability purposes.
 
 What *does* matter though is making sure **all the properties are separated by commas** (","). Or else, the engine won't be able to load the chart correctly.
  
