@@ -108,10 +108,10 @@ If the time signature is 4 for example, each beat will be defined as `{0,0} {0,1
 
 ```json
 "chart": [
-    {"type":"__", "name":"__", "bar":0, "beat":0, "repeat":x, "interval":y}
+    {"type":"__", "name":"__", "bar":0, "beat":0, "repeat":"_x", "interval":"_y"}
 ]
 ```
-*Optionally, you can choose to repeat the cue `x` times at an interval `y`. (In BEATS)*
+*Optionally, you can choose to repeat the cue `_x` times at an interval `_y`. (In BEATS)*
 *You MUST add both properties in order for it to work.*
 
 ## Built-In Events
