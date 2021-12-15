@@ -12,50 +12,60 @@ What *does* matter though is making sure **all the properties are separated by c
 
 ## Properties
 
-### `name`
-The name of the chart. Could be used for display purposes.
+| Property                  | Decription                                                                                       |
+|---------------------------|--------------------------------------------------------------------------------------------------|
+| `name`                    | The name of the game/remix. Could be used for display purposes                                   |
+| `bpm`                     | Starting bpm of the song                                                                         |
+| `time_signature`          | The length of a bar, in terms of beats. (a 4/4 song will have a time signature of 4)             |
+| `music_path`              | Path used to load the music.                                                                     |
+| `loop`                    | Is the music going to loop? (Practice theme)                                                     |
+| `audio_offset` (optional) | The beggining of the song. (**In seconds**). Useful for delayed audio                            |
+| `input_margin` (optional) | Leniency of the input system (**In seconds**). Useful for slow or fast songs                     |
+| `minigames`               | List`[]` of minigame identifiers that the song will use. (Check `routing` for more informations) |
+| `patterns`                | List`[]` of patterns that the song will use. (Check `Patterns` for more informations)            |
+| `starting_minigame`       | Identifier of the first minigame of the song/remix                                               |
+| `chart`                   | Actual chart of the song. (Check `Charting` for more informations)                               |
 
-### `bpm`
-The starting bpm that the song will use.
+### Routing
+Minigames are loaded using an identifier.
+The engine will try to find the scene associated to that identifier using the `data/scene_route.json` file.
 
-### `time_signature`
-The length of a bar, in terms of beats.
+For example, if you load the minigame with the identifier `min_xyz`, and the following line is in the routing file:
+```json
+{
+  "routes": [
+    {"name":"min_xyz","path":"res://minigames/min_xyz/min_xyz.tscn"}
+  ]
+}
+```
 
-### `music_path`
+The scene `min_xyz.tscn` will be instanciated.
 
-Path used to load the music.
-
-### `loop`
-
-Defines if a music is looping or not.
-
-For example, 4/4 songs will be defined as `"time_signature":4`, whereas 3/4 songs will use `"time_signature":3`.
-
-### `minigames`
-
-The minigames that the remix/game will use. It is defined by an *list* `[]` of identifiers.
-
-Those identifiers are linked to scenes in the project. If you want to learn more about it, check the `data/scene_route.json` file.
-
-### `starting_minigame`
-
-This is simply the identifier of the minigame that will be displayed at the start of the song.
-
-### `loaded_patterns`
-
-The patterns that will be loaded and used throughout the remix/minigame. It is defined by an *list* `[]` of identifiers.
-
-If a pattern is correctly loaded, it will then be able to be used in the chart, using a `pattern` cue. (For further informations, check the **Charting** and **Loading patterns** sections.)
-
+### Patterns
+If a pattern is correctly loaded, it will then be able to be used in the chart, using a `pattern` cue. (For further informations, check the **Charting** section)
 *Example, pattern with identifier `min_xyz` will try to load the file at the path `data/patterns/min_xyz.json`.*
 
-### `chart`
+## Example header file
 
-Check the **Charting** section.
+```json
+{
+  "name":"Debug Remix",
+  "bpm":149,
+  "time_signature":4,
 
-## Example
+  "loop":false,
+  "music_path":"res://assets/music/misc/mus_worn_out_tapes.mp3",
 
-![example](https://media.discordapp.net/attachments/634402259421102082/920283560794009620/unknown.png)
+  "input_margin":0.05,
+  "audio_offset":0,
+
+  "starting_minigame":"min_bird",
+  "minigames": ["min_debug", "min_bird"],
+  "loaded_patterns":["min_debug"],
+
+  "chart": []
+}
+```
 
 # Charting
 
