@@ -75,20 +75,30 @@ Like the song header, the formatting is just written in that way for readability
 
 ## Properties
 
+```json
+"chart": [
+    {"type":"__", "name":"__", "bar":0, "beat":0}
+]
+```
+*Average structure of a cue*
+
+```json
+"chart": [
+    {"type":"event", "name":"__", "value":"__", "bar":0, "beat":0}
+]
+```
+*Sometimes, the cue will have a `value` property. It is especially true for `event` type of cues...*
+
+
 ### `type`
-
 The type of the cue used. Here are all the ones you can use:
-* `sfx` : Usually plays a sound. The `name` defines the name of the sound that needs to be played.
-* `event` : Launches a minigame-specific event, to control the flow of the game. Although this is generally used for events specific for the minigame, there are general built-in events used to control the flow of the remix itself. (Check the *Built-In Events* section).
 
-(!) The `value` property is often used alongside the `event` type! It's use is different depending on what you want to do.
-
-* `input` : Indicates to the engine that an input is intended at that point of the song.
-
-* `pattern` : Will load a pre-defined pattern at that position of the song. A pattern is just a bunch of cues put together in order to form one. It makes the chart less verbose and more versatile. (To understand how a pattern is defined, check the `data/patterns` folder.)
-
-### `name`
-Depends on what `type` of cue you're using. On the general case, it defines the identifier of the sfx you want to play, event you want to launch, type of input, name of pattern, etc.
+| **Input type** | **description**                                                                                                      | **name**                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------|
+| `sfx`          | Usually plays a sound                                                                                                | Identifier of the sfx (like `"snd_cowbell"`) |
+| `event`        | Controls the flow of the game. Can be minigame specific or built in the engine. (Check events for more informations) | Identifier of the envent                     |
+| `input`        | Indicates to the engine that an input is intended at that point of the song.                                         | What type of input is expected               |
+| `pattern`      | Will load a pre-defined pattern at that position of the song. (Check `patterns` for more informations)               | Identifier of the pattern                    |
 
 ### `bar` and `beat`
 Those two properties describes the position of the cue in the chart. No matter in which order you put the cues in, it'll always be sorted in order of appearance in the end.
@@ -98,7 +108,6 @@ If the time signature is 4 for example, each beat will be defined as `{0,0} {0,1
 ### `"repeat":x , "interval":y` *(OPTIONAL)*
 
 Repeat the current cue `x` times, with a `y` interval between two cues (IN BEATS).
-
 If you add a `repeat` property, you MUST add an `interval` property as well. 
 
 ## Built-In Events
