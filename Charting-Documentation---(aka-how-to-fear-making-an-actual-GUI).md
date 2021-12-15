@@ -89,7 +89,6 @@ Like the song header, the formatting is just written in that way for readability
 ```
 *Sometimes, the cue will have a `value` property. It is especially true for `event` type of cues...*
 
-
 ### `type`
 The type of the cue used. Here are all the ones you can use:
 
@@ -107,8 +106,13 @@ If the time signature is 4 for example, each beat will be defined as `{0,0} {0,1
 
 ### `"repeat":x , "interval":y` *(OPTIONAL)*
 
-Repeat the current cue `x` times, with a `y` interval between two cues (IN BEATS).
-If you add a `repeat` property, you MUST add an `interval` property as well. 
+```json
+"chart": [
+    {"type":"__", "name":"__", "bar":0, "beat":0, "repeat":x, "interval":y}
+]
+```
+*Optionally, you can choose to repeat the cue `x` times at an interval `y`. (In BEATS)*
+*You MUST add both properties in order for it to work.*
 
 ## Built-In Events
 
@@ -117,7 +121,23 @@ If you add a `repeat` property, you MUST add an `interval` property as well.
 
 ## Examples
 
-![](https://media.discordapp.net/attachments/634402259421102082/920381800990257222/unknown.png)
+```json
+    {"type":"event", "name":"load_minigame", "bar":3, "beat":3.5, "value":"min_debug"},
+
+    {"type":"event", "name":"set_dancers", "bar":3, "beat":3.9, "value":true},
+
+    {"type":"pattern", "name":"single_cube", "bar": 4, "beat":0 , "repeat":4, "interval": 1.5},
+    {"type":"pattern", "name":"single_cube", "bar": 5, "beat":2 },
+
+    {"type":"pattern", "name":"single_cube", "bar": 6, "beat":0, "repeat":3, "interval":1.5 },
+    {"type":"pattern", "name":"double_cube", "bar": 7, "beat":0 },
+    {"type":"pattern", "name":"double_cube", "bar": 7, "beat":2 },
+
+    {"type":"event", "name":"load_minigame", "bar":7, "beat":3.7, "value":"min_bird"},
+
+    {"type":"sfx", "name":"snd_chirp", "bar": 8, "beat":0 },
+    {"type":"sfx", "name":"snd_chirp", "bar": 8, "beat":1 }
+```
 
 *Some cues and events.*
 
