@@ -21,6 +21,14 @@ The starting bpm that the song will use.
 ### `time_signature`
 The length of a bar, in terms of beats.
 
+### `music_path`
+
+Path used to load the music.
+
+### `loop`
+
+Defines if a music is looping or not.
+
 For example, 4/4 songs will be defined as `"time_signature":4`, whereas 3/4 songs will use `"time_signature":3`.
 
 ### `minigames`
