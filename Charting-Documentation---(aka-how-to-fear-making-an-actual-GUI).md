@@ -7,6 +7,8 @@ Technically speaking, the song is a *dictionnary* containing all the properties 
 **/!\ THE ORDER OF THE PROPERTIES DOESNT MATTER, AND THE AMOUNT OF NEW LINES WON'T CHANGE ANYTHING.** The formatting is just made for readability purposes.
 
 What *does* matter though is making sure **all the properties are separated by commas** (","). Or else, the engine won't be able to load the chart correctly.
+
+This charting guide is mostly written so I can remember how it works, if I ever forget (Or for people wanting to pick the project back up).
  
 # Song header
 
@@ -111,7 +113,8 @@ If the time signature is 4 for example, each beat will be defined as `{0,0} {0,1
     {"type":"__", "name":"__", "bar":0, "beat":0, "repeat":"_x", "interval":"_y"}
 ]
 ```
-*Optionally, you can choose to repeat the cue `_x` times at an interval `_y`. (In BEATS)*
+*Optionally, you can choose to repeat the cue `_x` times at an interval `_y`(In BEATS).*
+
 *You MUST add both properties in order for it to work.*
 
 ## Built-In Events
